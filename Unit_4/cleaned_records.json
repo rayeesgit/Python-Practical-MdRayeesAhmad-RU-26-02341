@@ -1,0 +1,72 @@
+{
+  "threshold": 75.0,
+  "summary_statistics": {
+    "total_records": 12,
+    "mean_score": 78.79,
+    "min_score": 59.0,
+    "max_score": 93.0,
+    "count_per_branch": {
+      "AI & ML": 4,
+      "CSE": 3,
+      "Data Science": 5
+    }
+  },
+  "filtered_records": [
+    {
+      "ID": "101",
+      "Name": "Md Rayees Ahmad",
+      "Branch": "Data Science",
+      "Score": 91.5,
+      "Status": "Pass"
+    },
+    {
+      "ID": "102",
+      "Name": "Muskan Kumari",
+      "Branch": "Data Science",
+      "Score": 88.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "103",
+      "Name": "Hamza Jawed",
+      "Branch": "AI & ML",
+      "Score": 84.5,
+      "Status": "Pass"
+    },
+    {
+      "ID": "105",
+      "Name": "Priya Nair",
+      "Branch": "Data Science",
+      "Score": 79.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "107",
+      "Name": "Sneha Verma",
+      "Branch": "CSE",
+      "Score": 93.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "109",
+      "Name": "Kavya Rao",
+      "Branch": "AI & ML",
+      "Score": 86.0,
+      "Status": "Pass"
+    },
+    {
+      "ID": "110",
+      "Name": "Ankit Kumar",
+      "Branch": "CSE",
+      "Score": 77.5,
+      "Status": "Pass"
+    },
+    {
+      "ID": "111",
+      "Name": "Isha Gupta",
+      "Branch": "Data Science",
+      "Score": 82.0,
+      "Status": "Pass"
+    }
+  ]
+}

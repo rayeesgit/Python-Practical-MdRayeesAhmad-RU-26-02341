@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ETL Pipeline Report</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 32px; background: #f8fafc; color: #1e293b; }
+  h1 { color: #0f172a; margin-bottom: 6px; }
+  .stats { background: #e2e8f0; padding: 14px 18px; border-radius: 8px; margin: 16px 0 24px; }
+  table { width: 100%; border-collapse: collapse; background: #ffffff; }
+  th, td { padding: 10px 14px; border: 1px solid #cbd5e1; text-align: left; }
+  th { background: #1e3a8a; color: #ffffff; }
+  tr:nth-child(even) { background: #f1f5f9; }
+</style>
+</head>
+<body>
+  <h1>Structured Data ETL Report</h1>
+  <p>Filtered records with Score &ge; 75.0</p>
+  <div class="stats">
+    <strong>Total Records:</strong> 12 |
+    <strong>Mean Score:</strong> 78.79 |
+    <strong>Min:</strong> 59.0 |
+    <strong>Max:</strong> 93.0<br>
+    <strong>Branch Counts:</strong> AI &amp; ML: 4, CSE: 3, Data Science: 5
+  </div>
+  <table>
+    <thead>
+      <tr><th>ID</th><th>Name</th><th>Branch</th><th>Score</th><th>Status</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>101</td><td>Md Rayees Ahmad</td><td>Data Science</td><td>91.5</td><td>Pass</td></tr>
+<tr><td>102</td><td>Muskan Kumari</td><td>Data Science</td><td>88.0</td><td>Pass</td></tr>
+<tr><td>103</td><td>Hamza Jawed</td><td>AI &amp; ML</td><td>84.5</td><td>Pass</td></tr>
+<tr><td>105</td><td>Priya Nair</td><td>Data Science</td><td>79.0</td><td>Pass</td></tr>
+<tr><td>107</td><td>Sneha Verma</td><td>CSE</td><td>93.0</td><td>Pass</td></tr>
+<tr><td>109</td><td>Kavya Rao</td><td>AI &amp; ML</td><td>86.0</td><td>Pass</td></tr>
+<tr><td>110</td><td>Ankit Kumar</td><td>CSE</td><td>77.5</td><td>Pass</td></tr>
+<tr><td>111</td><td>Isha Gupta</td><td>Data Science</td><td>82.0</td><td>Pass</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

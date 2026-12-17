@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ETLReport threshold="75.0">
+  <Summary>
+    <TotalRecords>12</TotalRecords>
+    <MeanScore>78.79</MeanScore>
+    <MinScore>59.0</MinScore>
+    <MaxScore>93.0</MaxScore>
+    <CountPerBranch>
+      <Branch name="AI &amp; ML">4</Branch>
+      <Branch name="CSE">3</Branch>
+      <Branch name="Data Science">5</Branch>
+    </CountPerBranch>
+  </Summary>
+  <FilteredRecords>
+    <Record id="101">
+      <Name>Md Rayees Ahmad</Name>
+      <Branch>Data Science</Branch>
+      <Score>91.5</Score>
+      <Status>Pass</Status>
+    </Record>
+    <Record id="102">
+      <Name>Muskan Kumari</Name>
+      <Branch>Data Science</Branch>
+      <Score>88.0</Score>
+      <Status>Pass</Status>
+    </Record>
+    <Record id="103">
+      <Name>Hamza Jawed</Name>
+      <Branch>AI &amp; ML</Branch>
+      <Score>84.5</Score>
+      <Status>Pass</Status>
+    </Record>
+    <Record id="105">
+      <Name>Priya Nair</Name>
+      <Branch>Data Science</Branch>
+      <Score>79.0</Score>
+      <Status>Pass</Status>
+    </Record>
+    <Record id="107">
+      <Name>Sneha Verma</Name>
+      <Branch>CSE</Branch>
+      <Score>93.0</Score>
+      <Status>Pass</Status>
+    </Record>
+    <Record id="109">
+      <Name>Kavya Rao</Name>
+      <Branch>AI &amp; ML</Branch>
+      <Score>86.0</Score>
+      <Status>Pass</Status>
+    </Record>
+    <Record id="110">
+      <Name>Ankit Kumar</Name>
+      <Branch>CSE</Branch>
+      <Score>77.5</Score>
+      <Status>Pass</Status>
+    </Record>
+    <Record id="111">
+      <Name>Isha Gupta</Name>
+      <Branch>Data Science</Branch>
+      <Score>82.0</Score>
+      <Status>Pass</Status>
+    </Record>
+  </FilteredRecords>
+</ETLReport>

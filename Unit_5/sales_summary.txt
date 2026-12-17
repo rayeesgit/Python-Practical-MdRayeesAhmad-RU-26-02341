@@ -1,0 +1,51 @@
+====================================================================
+           SALES DATA CLEANING & AGGREGATION SUMMARY
+====================================================================
+Raw Shape       : (18, 7)
+Cleaned Shape   : (16, 8)
+Raw Null Counts : {'Order_ID': 0, 'Date': 0, 'Region': 1, 'Category': 0, 'Product': 0, 'Units_Sold': 1, 'Unit_Price': 1}
+--------------------------------------------------------------------
+High-Value Orders (loc filter >= Rs. 20,000):
+Order_ID Region Product  Total_Sales
+   ORD01  North  Laptop     110000.0
+   ORD03   East  Tablet      90000.0
+   ORD06   East Monitor      43500.0
+   ORD07  South Pen Set      42000.0
+   ORD11  South  Laptop      56000.0
+   ORD14  North  Tablet      35000.0
+   ORD16   East Monitor      28400.0
+--------------------------------------------------------------------
+Sample First 5 Rows (iloc):
+Order_ID Region  Product  Total_Sales
+   ORD01  North   Laptop     110000.0
+   ORD02  South    Mouse       6500.0
+   ORD03   East   Tablet      90000.0
+   ORD04   West Notebook       3000.0
+   ORD05  North Keyboard      11000.0
+--------------------------------------------------------------------
+Sales by Region (groupby + agg):
+             sum      mean  count
+Region                           
+East    171700.0  34340.00      5
+North   160200.0  40050.00      4
+South   110800.0  27700.00      4
+West     24200.0   8066.67      3
+--------------------------------------------------------------------
+Sales by Category (groupby + agg):
+                  sum      mean  count
+Category                              
+Accessories   40000.0   8000.00      5
+Electronics  375700.0  53671.43      7
+Stationery    51200.0  12800.00      4
+--------------------------------------------------------------------
+Descriptive Statistics (describe):
+       Units_Sold  Unit_Price  Total_Sales
+count       16.00       16.00        16.00
+mean         6.88    11860.62     29181.25
+std          6.24    18232.26     32586.20
+min          1.00      120.00      2000.00
+25%          2.75      837.50      6450.00
+50%          5.00     2800.00     11900.00
+75%          8.50    15250.00     42375.00
+max         25.00    56000.00    110000.00
+====================================================================
